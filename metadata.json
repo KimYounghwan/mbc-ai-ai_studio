@@ -1,0 +1,8 @@
+{
+  "name": "AI Video Studio",
+  "description": "A comprehensive AI-powered video production studio to plan, script, visualize, and narrate your content.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
